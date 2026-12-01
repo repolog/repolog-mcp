@@ -18,6 +18,16 @@ Transport: Streamable HTTP · Auth: `Authorization: Bearer rl_…`
 
 ## Setup
 
+### Sign in with Repolog (OAuth)
+
+Clients that support OAuth, such as claude.ai custom connectors and ChatGPT, only need the URL:
+
+```
+https://repolog.io/api/mcp
+```
+
+You sign in to Repolog, pick a workspace if you're in more than one, and allow access. You don't need an API key.
+
 ### Claude Code (plugin)
 
 ```bash

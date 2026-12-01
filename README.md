@@ -35,7 +35,7 @@ claude plugin marketplace add repolog/repolog-mcp
 claude plugin install repolog@repolog
 ```
 
-Claude Code asks for your API key when you install the plugin and stores it securely.
+Run `/mcp` in Claude Code, choose Repolog, then Authenticate. You sign in to Repolog and pick a workspace; no API key needed.
 
 ### Claude Code (manual)
 

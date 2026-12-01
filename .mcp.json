@@ -2,10 +2,7 @@
   "mcpServers": {
     "repolog": {
       "type": "http",
-      "url": "https://repolog.io/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.repolog_api_key}"
-      }
+      "url": "https://repolog.io/api/mcp"
     }
   }
 }

@@ -3,11 +3,20 @@
   "name": "io.repolog/repolog",
   "title": "Repolog",
   "description": "Website audits (SEO, performance, accessibility, security, AI readiness) and keyword research.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "websiteUrl": "https://repolog.io",
   "icons": [
-    { "src": "https://repolog.io/favicon.svg", "mimeType": "image/svg+xml" },
-    { "src": "https://repolog.io/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    {
+      "src": "https://repolog.io/favicon.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://repolog.io/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ],
   "repository": {
     "url": "https://github.com/repolog/repolog-mcp",
@@ -20,8 +29,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer token with a Repolog API key (rl_...), created at repolog.io/dashboard/api-keys",
-          "isRequired": true,
+          "description": "Optional. Clients that support OAuth sign in to Repolog automatically. API-key clients send Bearer rl_... (create at repolog.io/dashboard/api-keys).",
+          "isRequired": false,
           "isSecret": true,
           "value": "Bearer {api_key}"
         }
